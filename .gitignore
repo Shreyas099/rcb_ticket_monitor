@@ -1,0 +1,15 @@
+# Config files with sensitive data
+config.json
+.monitor_state.json
+
+# Logs
+monitor.log
+*.log
+
+# Mac OS files
+.DS_Store
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class

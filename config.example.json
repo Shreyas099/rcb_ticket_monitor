@@ -1,0 +1,38 @@
+{
+  "check_interval_seconds": 30,
+  "your_phone_numbers": [
+    "+1XXXXXXXXXX",
+    "+91XXXXXXXXXX"
+  ],
+  "twilio_account_sid": "YOUR_ACCOUNT_SID_HERE",
+  "twilio_auth_token": "YOUR_AUTH_TOKEN_HERE",
+  "twilio_phone_number": "YOUR_TWILIO_NUMBER_HERE",
+  "enable_phone_call": true,
+  "enable_sms": true,
+  "enable_desktop_notification": true,
+  "enable_sound_alarm": true,
+  "enable_auto_open_browser": true,
+  "call_message": "Alert! R C B tickets may now be available! Go check the website immediately! Tickets on the Royal Challengers Bengaluru website have changed. Rush now!",
+  "sms_message": "🚨 RCB TICKET ALERT! The ticket page has changed — tickets may be available NOW! Go to: https://shop.royalchallengers.com/ticket",
+  "sold_out_keywords": [
+    "sold out",
+    "no tickets",
+    "not available",
+    "coming soon",
+    "tickets will be available",
+    "currently unavailable",
+    "check back later",
+    "stay tuned"
+  ],
+  "availability_keywords": [
+    "buy now",
+    "book now",
+    "add to cart",
+    "select seats",
+    "choose seats",
+    "book tickets",
+    "₹",
+    "price",
+    "available"
+  ]
+}
